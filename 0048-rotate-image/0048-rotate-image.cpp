@@ -1,18 +1,18 @@
 class Solution {
 public:
     void rotate(vector<vector<int>>& matrix) {
-        int i = 0 ; 
-        int j = matrix.size() - 1;
-        while(i < j){
-            for(int k = 0 ; k < matrix.size() ; k++){
-                swap(matrix[i][k],matrix[j][k]);
+        int size = matrix.size();
+        for(int i = 0 ; i < size ; i++){
+            for(int j = i + 1 ; j < size ; j++){
+                swap(matrix[i][j],matrix[j][i]);
             }
-            i++;
-            j--;
         }
-        for(int d = 0 ; d < matrix.size() ; d++){
-            for(int s = d + 1 ; s < matrix.size() ; s++){
-                swap(matrix[d][s],matrix[s][d]);
+        for(int i = 0 ; i < size ; i++){
+            int j = 0 , k = size - 1;
+            while(j < k){
+                swap(matrix[i][j],matrix[i][k]);
+                j++;
+                k--;
             }
         }
     }
