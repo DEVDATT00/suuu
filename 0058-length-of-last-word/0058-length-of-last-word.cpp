@@ -1,19 +1,12 @@
 class Solution {
 public:
     int lengthOfLastWord(string s) {
-        int first = -1;
-        int last = s.length();
-        for(int i = 0 ; i < s.length()-1 ; i++){
-            if(s[i] == ' ' && s[i+1] != ' '){
-                first = i;
-            }
-        }
-        for(int i = s.length() - 1; i >= 0 ; i--){
-            if(s[i] != ' '){
-                last = i;
-                break;
-            }
-        }
-        return abs(last-first );
+        int lastspace = s.length() - 1;
+        while(lastspace >= 0 && s[lastspace] == ' ')
+            lastspace--;
+        int firstspace = lastspace;
+        while(firstspace >= 0 && s[firstspace] != ' ')
+            firstspace--;
+        return lastspace - firstspace;
     }
 };
