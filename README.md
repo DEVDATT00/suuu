@@ -179,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/DEVDATT00/suuu/tree/master/0373-find-k-pairs-with-smallest-sums) |
 | [0377-combination-sum-iv](https://github.com/DEVDATT00/suuu/tree/master/0377-combination-sum-iv) |
 | [0414-third-maximum-number](https://github.com/DEVDATT00/suuu/tree/master/0414-third-maximum-number) |
+| [0416-partition-equal-subset-sum](https://github.com/DEVDATT00/suuu/tree/master/0416-partition-equal-subset-sum) |
 | [0419-battleships-in-a-board](https://github.com/DEVDATT00/suuu/tree/master/0419-battleships-in-a-board) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/DEVDATT00/suuu/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/DEVDATT00/suuu/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
@@ -638,6 +639,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/DEVDATT00/suuu/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0337-house-robber-iii](https://github.com/DEVDATT00/suuu/tree/master/0337-house-robber-iii) |
 | [0377-combination-sum-iv](https://github.com/DEVDATT00/suuu/tree/master/0377-combination-sum-iv) |
+| [0416-partition-equal-subset-sum](https://github.com/DEVDATT00/suuu/tree/master/0416-partition-equal-subset-sum) |
 | [0486-predict-the-winner](https://github.com/DEVDATT00/suuu/tree/master/0486-predict-the-winner) |
 | [0494-target-sum](https://github.com/DEVDATT00/suuu/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/DEVDATT00/suuu/tree/master/0509-fibonacci-number) |
@@ -1423,9 +1425,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Knapsack Problem
 |  |
 | ------- |
+| [0416-partition-equal-subset-sum](https://github.com/DEVDATT00/suuu/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/DEVDATT00/suuu/tree/master/0494-target-sum) |
 ## 0-1 Knapsack
 |  |
 | ------- |
+| [0416-partition-equal-subset-sum](https://github.com/DEVDATT00/suuu/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/DEVDATT00/suuu/tree/master/0494-target-sum) |
 <!---LeetCode Topics End-->
