@@ -593,6 +593,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2000-reverse-prefix-of-word](https://github.com/DEVDATT00/suuu/tree/master/2000-reverse-prefix-of-word) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/DEVDATT00/suuu/tree/master/2024-maximize-the-confusion-of-an-exam) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/DEVDATT00/suuu/tree/master/2053-kth-distinct-string-in-an-array) |
+| [2299-strong-password-checker-ii](https://github.com/DEVDATT00/suuu/tree/master/2299-strong-password-checker-ii) |
 | [2315-count-asterisks](https://github.com/DEVDATT00/suuu/tree/master/2315-count-asterisks) |
 | [2810-faulty-keyboard](https://github.com/DEVDATT00/suuu/tree/master/2810-faulty-keyboard) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/DEVDATT00/suuu/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
