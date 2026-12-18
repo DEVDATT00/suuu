@@ -186,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0463-island-perimeter](https://github.com/DEVDATT00/suuu/tree/master/0463-island-perimeter) |
 | [0485-max-consecutive-ones](https://github.com/DEVDATT00/suuu/tree/master/0485-max-consecutive-ones) |
 | [0486-predict-the-winner](https://github.com/DEVDATT00/suuu/tree/master/0486-predict-the-winner) |
+| [0494-target-sum](https://github.com/DEVDATT00/suuu/tree/master/0494-target-sum) |
 | [0542-01-matrix](https://github.com/DEVDATT00/suuu/tree/master/0542-01-matrix) |
 | [0561-array-partition](https://github.com/DEVDATT00/suuu/tree/master/0561-array-partition) |
 | [0566-reshape-the-matrix](https://github.com/DEVDATT00/suuu/tree/master/0566-reshape-the-matrix) |
@@ -638,6 +639,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0337-house-robber-iii](https://github.com/DEVDATT00/suuu/tree/master/0337-house-robber-iii) |
 | [0377-combination-sum-iv](https://github.com/DEVDATT00/suuu/tree/master/0377-combination-sum-iv) |
 | [0486-predict-the-winner](https://github.com/DEVDATT00/suuu/tree/master/0486-predict-the-winner) |
+| [0494-target-sum](https://github.com/DEVDATT00/suuu/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/DEVDATT00/suuu/tree/master/0509-fibonacci-number) |
 | [0542-01-matrix](https://github.com/DEVDATT00/suuu/tree/master/0542-01-matrix) |
 | [0576-out-of-boundary-paths](https://github.com/DEVDATT00/suuu/tree/master/0576-out-of-boundary-paths) |
@@ -1237,6 +1239,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0113-path-sum-ii](https://github.com/DEVDATT00/suuu/tree/master/0113-path-sum-ii) |
 | [0216-combination-sum-iii](https://github.com/DEVDATT00/suuu/tree/master/0216-combination-sum-iii) |
 | [0257-binary-tree-paths](https://github.com/DEVDATT00/suuu/tree/master/0257-binary-tree-paths) |
+| [0494-target-sum](https://github.com/DEVDATT00/suuu/tree/master/0494-target-sum) |
 | [0784-letter-case-permutation](https://github.com/DEVDATT00/suuu/tree/master/0784-letter-case-permutation) |
 | [0797-all-paths-from-source-to-target](https://github.com/DEVDATT00/suuu/tree/master/0797-all-paths-from-source-to-target) |
 | [0967-numbers-with-same-consecutive-differences](https://github.com/DEVDATT00/suuu/tree/master/0967-numbers-with-same-consecutive-differences) |
@@ -1417,4 +1420,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/DEVDATT00/suuu/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/DEVDATT00/suuu/tree/master/0494-target-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/DEVDATT00/suuu/tree/master/0494-target-sum) |
 <!---LeetCode Topics End-->
