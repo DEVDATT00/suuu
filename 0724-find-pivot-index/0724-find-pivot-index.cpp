@@ -1,14 +1,15 @@
 class Solution {
 public:
     int pivotIndex(vector<int>& nums) {
-        int sum = 0;
-        for(int i : nums)
-            sum += i;
-        int count = 0;
+        int total = 0;
         for(int i = 0 ; i < nums.size() ; i++){
-            if(sum == (count * 2 + nums[i]))
+            total += nums[i];
+        }
+        int sum = 0;
+        for(int i = 0 ; i < nums.size() ; i++){
+            if(total - sum - nums[i] == sum)
                 return i;
-            count += nums[i];
+            sum += nums[i];
         }
         return -1;
     }
