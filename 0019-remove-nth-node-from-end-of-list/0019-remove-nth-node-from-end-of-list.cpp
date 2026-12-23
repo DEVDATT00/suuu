@@ -11,37 +11,44 @@
 class Solution {
 public:
     ListNode* removeNthFromEnd(ListNode* head, int n) {
-        ListNode*tem = nullptr;
-        if(head -> next == nullptr){
-            return tem;
+        ListNode dummy(0);
+        dummy.next = head;
+        ListNode* slow = &dummy;
+        ListNode* fast = &dummy;
+        for(int i = 0 ; i < n ; i++)
+            fast = fast->next;
+        while(fast -> next){
+            slow = slow -> next;
+            fast = fast -> next;
         }
-        int count = 0;
-        tem = head;
-        while(tem != nullptr){
-            count++;
-            tem = tem -> next;
-        }
-        if(count == 1 && n == 1){
-            return nullptr;
-        }
-        if(count == 2 && n == 1){
-            head -> next = nullptr;
-            return head;
-        }
-        if(count == n){
-           return head->next;
-        }
-        count = count - n ;
-        tem = head;
-        for(int i = 0 ; i < count - 1 ; i++){
-            tem = tem -> next;
-        }
-        if(tem -> next != nullptr &&tem -> next -> next != nullptr){
-            tem -> next = tem -> next -> next;
-        }
-        else{
-            tem -> next = nullptr;
-        }
-        return head;
+        ListNode* tem = slow -> next;
+        slow -> next = slow->next->next;
+        delete tem;
+        return dummy.next;
     }
 };
+// class Solution {
+// public:
+//     ListNode* removeNthFromEnd(ListNode* head, int n) {
+//         ListNode dummy(0);
+//         dummy.next = head;
+
+//         ListNode* fast = &dummy;
+//         ListNode* slow = &dummy;
+
+//         for(int i = 0; i < n; i++) {
+//             fast = fast->next;
+//         }
+
+//         while(fast->next != nullptr) {
+//             fast = fast->next;
+//             slow = slow->next;
+//         }
+
+//         ListNode* temp = slow->next;
+//         slow->next = slow->next->next;
+//         delete temp;
+
+//         return dummy.next;
+//     }
+// };
