@@ -160,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/DEVDATT00/suuu/tree/master/0130-surrounded-regions) |
 | [0135-candy](https://github.com/DEVDATT00/suuu/tree/master/0135-candy) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/DEVDATT00/suuu/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0152-maximum-product-subarray](https://github.com/DEVDATT00/suuu/tree/master/0152-maximum-product-subarray) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/DEVDATT00/suuu/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/DEVDATT00/suuu/tree/master/0169-majority-element) |
 | [0174-dungeon-game](https://github.com/DEVDATT00/suuu/tree/master/0174-dungeon-game) |
@@ -654,6 +655,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0119-pascals-triangle-ii](https://github.com/DEVDATT00/suuu/tree/master/0119-pascals-triangle-ii) |
 | [0120-triangle](https://github.com/DEVDATT00/suuu/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/DEVDATT00/suuu/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0152-maximum-product-subarray](https://github.com/DEVDATT00/suuu/tree/master/0152-maximum-product-subarray) |
 | [0174-dungeon-game](https://github.com/DEVDATT00/suuu/tree/master/0174-dungeon-game) |
 | [0198-house-robber](https://github.com/DEVDATT00/suuu/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/DEVDATT00/suuu/tree/master/0213-house-robber-ii) |
