@@ -185,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/DEVDATT00/suuu/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/DEVDATT00/suuu/tree/master/0373-find-k-pairs-with-smallest-sums) |
 | [0377-combination-sum-iv](https://github.com/DEVDATT00/suuu/tree/master/0377-combination-sum-iv) |
+| [0410-split-array-largest-sum](https://github.com/DEVDATT00/suuu/tree/master/0410-split-array-largest-sum) |
 | [0414-third-maximum-number](https://github.com/DEVDATT00/suuu/tree/master/0414-third-maximum-number) |
 | [0416-partition-equal-subset-sum](https://github.com/DEVDATT00/suuu/tree/master/0416-partition-equal-subset-sum) |
 | [0419-battleships-in-a-board](https://github.com/DEVDATT00/suuu/tree/master/0419-battleships-in-a-board) |
@@ -402,6 +403,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/DEVDATT00/suuu/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/DEVDATT00/suuu/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0367-valid-perfect-square](https://github.com/DEVDATT00/suuu/tree/master/0367-valid-perfect-square) |
+| [0410-split-array-largest-sum](https://github.com/DEVDATT00/suuu/tree/master/0410-split-array-largest-sum) |
 | [0441-arranging-coins](https://github.com/DEVDATT00/suuu/tree/master/0441-arranging-coins) |
 | [0633-sum-of-square-numbers](https://github.com/DEVDATT00/suuu/tree/master/0633-sum-of-square-numbers) |
 | [0658-find-k-closest-elements](https://github.com/DEVDATT00/suuu/tree/master/0658-find-k-closest-elements) |
@@ -664,6 +666,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/DEVDATT00/suuu/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0337-house-robber-iii](https://github.com/DEVDATT00/suuu/tree/master/0337-house-robber-iii) |
 | [0377-combination-sum-iv](https://github.com/DEVDATT00/suuu/tree/master/0377-combination-sum-iv) |
+| [0410-split-array-largest-sum](https://github.com/DEVDATT00/suuu/tree/master/0410-split-array-largest-sum) |
 | [0416-partition-equal-subset-sum](https://github.com/DEVDATT00/suuu/tree/master/0416-partition-equal-subset-sum) |
 | [0486-predict-the-winner](https://github.com/DEVDATT00/suuu/tree/master/0486-predict-the-winner) |
 | [0494-target-sum](https://github.com/DEVDATT00/suuu/tree/master/0494-target-sum) |
@@ -722,6 +725,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/DEVDATT00/suuu/tree/master/0011-container-with-most-water) |
 | [0055-jump-game](https://github.com/DEVDATT00/suuu/tree/master/0055-jump-game) |
 | [0135-candy](https://github.com/DEVDATT00/suuu/tree/master/0135-candy) |
+| [0410-split-array-largest-sum](https://github.com/DEVDATT00/suuu/tree/master/0410-split-array-largest-sum) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/DEVDATT00/suuu/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0561-array-partition](https://github.com/DEVDATT00/suuu/tree/master/0561-array-partition) |
 | [0605-can-place-flowers](https://github.com/DEVDATT00/suuu/tree/master/0605-can-place-flowers) |
@@ -886,6 +890,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/DEVDATT00/suuu/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/DEVDATT00/suuu/tree/master/0238-product-of-array-except-self) |
+| [0410-split-array-largest-sum](https://github.com/DEVDATT00/suuu/tree/master/0410-split-array-largest-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/DEVDATT00/suuu/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/DEVDATT00/suuu/tree/master/0724-find-pivot-index) |
 | [0930-binary-subarrays-with-sum](https://github.com/DEVDATT00/suuu/tree/master/0930-binary-subarrays-with-sum) |
